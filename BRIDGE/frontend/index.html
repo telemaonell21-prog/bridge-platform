@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BRIDGE | Connect People</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <h1 class="logo">BRIDGE.</h1>
+
+        <nav>
+
+            <a href="#">Home</a>
+
+            <a href="#">Explore</a>
+
+            <a href="#">Messages</a>
+
+            <a href="#">About</a>
+            <button id="notificationButton" class="notification-btn">
+
+    🔔 Notifications
+
+</button>
+
+        </nav>
+
+        <button id="login-btn" class="login-btn">Sign In</button>
+        <button id="forgot-password-btn" type="button">
+
+    Forgot Password?
+
+</button>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h2>One World.<br>
+
+                    Millions of Connections.</h2>
+
+                <p>
+
+                    Welcome to BRIDGE — a place where people
+
+                    connect, communicate, share ideas and
+
+                    build meaningful relationships.
+
+                </p>
+
+                <button id="join-btn" class="join-btn" type="button">
+
+                    Join BRIDGE
+
+                </button>
+
+            </div>
+
+        </section>
+<!-- BRIDGE SOCIAL FEED -->
+
+<section class="feed-section" id="feed">
+
+    <div class="feed-heading">
+
+        <h2>Explore the BRIDGE Community</h2>
+
+        <p>Discover conversations. Share ideas. Connect with people.</p>
+
+    </div>
+
+    <div class="feed-layout">
+
+        <aside class="feed-sidebar">
+
+            <h3>Your Community</h3>
+
+            <p>Home Feed</p>
+
+            <p>Discover People</p>
+
+            <p>Trending Topics</p>
+
+            <p>Messages</p>
+
+        </aside>
+
+        <div class="feed-main">
+
+<div class="post-composer">
+
+    <h3>What's on your mind?</h3>
+
+    <p>Share your thoughts with the BRIDGE community.</p>
+
+    <textarea id="post-input" placeholder="What's on your mind?"></textarea>
+
+    <div class="composer-buttons">
+
+        <button type="button" id="publish-post">Publish</button>
+
+        <button type="button" id="cancel-post">Cancel</button>
+
+    </div>
+
+</div>
+</div>
+
+</div>
+
+</section>
+<!-- BRIDGE USER PROFILE -->
+
+<section class="profile-section" id="profile">
+
+    <div class="profile-card">
+
+        <div class="profile-cover"></div>
+
+        <div class="profile-info">
+
+            <div class="profile-avatar">H</div>
+
+            <h2>BRIDGE Member</h2>
+
+            <p class="profile-username">@bridge_member</p>
+
+            <p class="profile-bio">
+
+                Connecting with people, sharing ideas,
+
+                and building meaningful relationships.
+
+            </p>
+
+            <div class="profile-stats">
+
+                <div>
+
+                    <strong id="following-count">0</strong>
+
+                    <span>Posts</span>
+
+                </div>
+
+                <div>
+
+                    <strong>0</strong>
+
+                    <span>Followers</span>
+
+                </div>
+
+                <div>
+
+                    <strong id="follower-count">0</strong>
+
+                    <span>Following</span>
+
+                </div>
+
+            </div>
+
+            <button type="button" id="edit-profile-btn" class="edit-profile-btn">
+
+                Edit Profile
+
+            </button>
+            <button type="button" id="ceo-panel-button">
+
+    CEO Control Panel
+
+</button>
+
+<div id="ceo-panel" style="display: none;">
+
+    <h3>BRIDGE CEO Dashboard</h3>
+
+    <p>Welcome, CEO!</p>
+
+    <button id="manage-members">Manage Members</button>
+
+    <button id="manage-requests">Bridge Requests</button>
+
+    <button id="close-ceo-panel">Close Panel</button>
+
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- END BRIDGE USER PROFILE -->
+<!-- BRIDGE PRIVACY CENTRE -->
+
+<section class="privacy-section" id="privacy">
+
+    <h2>🔐 Privacy & Security Centre</h2>
+
+    <p>Manage your BRIDGE account privacy.</p>
+
+    <div class="privacy-option">
+
+        <div>
+
+            <h3>Private Account</h3>
+
+            <p>Control who can view your posts.</p>
+
+        </div>
+
+        <label>
+
+            <input type="checkbox" id="privateAccount">
+
+            Private
+
+        </label>
+
+    </div>
+
+    <div class="privacy-option">
+
+        <div>
+
+            <h3>Message Control</h3>
+
+            <p>Control who can message you.</p>
+
+        </div>
+
+        <button id="messageControl">Manage</button>
+
+    </div>
+
+    <div class="privacy-option">
+
+        <div>
+
+            <h3>Comment Control</h3>
+
+            <p>Manage comments on your posts.</p>
+
+        </div>
+
+        <button id="commentControl">Manage</button>
+
+    </div>
+
+    <div class="privacy-option">
+
+        <div>
+
+            <h3>Blocked Words Filter</h3>
+
+            <p>Manage unwanted words.</p>
+
+        </div>
+
+        <button id="blockedWords">Manage</button>
+        <select id="commentPermission">
+
+    <option value="everyone">Everyone</option>
+
+    <option value="followers">Followers only</option>
+
+    <option value="nobody">Nobody</option>
+
+</select>
+
+    </div>
+
+</section>
+
+<!-- END PRIVACY CENTRE -->
+
+<!-- BRIDGE EDIT PROFILE MODAL -->
+
+<div id="edit-profile-modal" class="profile-modal" style="display: none;">
+
+    <div class="profile-modal-content">
+
+        <h2>Edit Your Profile</h2>
+
+        <label>Full Name</label>
+
+        <input type="text" id="edit-profile-name" placeholder="Enter your name">
+
+        <label>Username</label>
+
+        <input type="text" id="edit-profile-username" placeholder="Enter username">
+
+        <label>Bio</label>
+
+        <textarea id="edit-profile-bio" placeholder="Tell people about yourself"></textarea>
+
+        <div class="profile-modal-buttons">
+
+            <button type="button" id="save-profile-btn">Save Changes</button>
+
+            <button type="button" id="close-profile-btn">Cancel</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- END EDIT PROFILE MODAL --></main>
+<!-- BRIDGE MEMBER CONNECTIONS -->
+
+<!-- BRIDGE GLOBAL CONNECTIONS -->
+
+<section class="connections-section" id="connections">
+
+    <h2>Discover People Worldwide 🌍</h2>
+
+    <p>Meet people, make connections and build friendships across the world.</p>
+
+    <div class="connection-search">
+
+        <input type="text"
+
+               id="memberSearch"
+
+               placeholder="Search people on BRIDGE...">
+
+        <button id="searchMembersBtn">Find People</button>
+
+    </div>
+
+    <div id="memberSearchResults">
+
+        <p>Discover people from around the world.</p>
+
+    </div>
+
+    <div class="connection-area">
+
+        <h3>Incoming Connection Requests</h3>
+
+        <div id="connectionRequests">
+
+            <p>No connection requests yet.</p>
+
+        </div>
+
+    </div>
+
+    <div class="connection-area">
+
+        <h3>My Connections</h3>
+
+        <div id="myConnections">
+
+            <p>Your connections will appear here.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- END BRIDGE GLOBAL CONNECTIONS -->
+
+<footer>
+
+    <p>© 2026 BRIDGE. Connecting the World.</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
+ 

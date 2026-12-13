@@ -1,0 +1,1157 @@
+/* BRIDGE - Main Design */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #080d1a;
+
+    color: white;
+
+    min-height: 100vh;
+
+}
+
+/* NAVIGATION */
+
+.navbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 25px 8%;
+
+    background: #10182b;
+
+    border-bottom: 1px solid #26334d;
+
+}
+
+.logo {
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: #38bdf8;
+
+    letter-spacing: 2px;
+
+}
+
+nav {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+nav a {
+
+    color: #cbd5e1;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+
+}
+
+nav a:hover {
+
+    color: #38bdf8;
+
+}
+
+/* BUTTONS */
+
+.login-btn,
+
+.join-btn {
+
+    background: #0ea5e9;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.login-btn:hover,
+
+.join-btn:hover {
+
+    background: #0284c7;
+
+    transform: translateY(-2px);
+
+}
+
+/* HERO SECTION */
+
+.hero {
+
+    min-height: 75vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background:
+
+        radial-gradient(
+
+            circle at center,
+
+            #172b4d 0%,
+
+            #080d1a 70%
+
+        );
+
+}
+
+.hero-content {
+
+    max-width: 750px;
+
+}
+
+.hero h2 {
+
+    font-size: 55px;
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+
+}
+
+.hero p {
+
+    color: #aab7ca;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+
+}
+
+.join-btn {
+
+    padding: 16px 35px;
+
+    font-size: 17px;
+
+}
+
+/* FOOTER */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    color: #8492a8;
+
+    background: #10182b;
+
+    border-top: 1px solid #26334d;
+
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 700px) {
+
+    .navbar {
+
+        flex-wrap: wrap;
+
+        gap: 20px;
+
+        justify-content: center;
+
+    }
+
+    nav {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+
+    }
+
+    .hero h2 {
+
+        font-size: 36px;
+
+    }
+
+    .hero p {
+
+        font-size: 16px;
+
+    }
+
+}
+
+/* BRIDGE SOCIAL FEED */
+
+.feed-section {
+
+    padding: 70px 8%;
+
+    background: #0b1222;
+
+}
+
+.feed-heading {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+.feed-heading h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 12px;
+
+    color: #38bdf8;
+
+}
+
+.feed-heading p {
+
+    color: #aab7ca;
+
+}
+
+.feed-layout {
+
+    display: grid;
+
+    grid-template-columns: 250px 1fr;
+
+    gap: 30px;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+.feed-sidebar,
+
+.post-composer,
+
+.post-card {
+
+    background: #10182b;
+
+    border: 1px solid #26334d;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+}
+
+.feed-sidebar h3 {
+
+    color: #38bdf8;
+
+    margin-bottom: 25px;
+
+}
+
+.feed-sidebar p {
+
+    color: #cbd5e1;
+
+    padding: 12px 0;
+
+    cursor: pointer;
+
+}
+
+.feed-main {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+}
+
+.post-composer h3,
+
+.post-card h3 {
+
+    margin-bottom: 12px;
+
+}
+
+.post-composer p,
+
+.post-card p {
+
+    color: #aab7ca;
+
+    line-height: 1.7;
+
+}
+
+.post-btn {
+
+    margin-top: 20px;
+
+    background: #0ea5e9;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+.post-author {
+
+    margin-bottom: 15px;
+
+    color: #38bdf8 !important;
+
+}
+
+.post-actions {
+
+    display: flex;
+
+    gap: 25px;
+
+    margin-top: 20px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #26334d;
+
+    color: #38bdf8;
+
+}
+
+@media (max-width: 700px) {
+
+    .feed-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .feed-heading h2 {
+
+        font-size: 25px;
+
+    }
+
+}
+
+/* =================================
+
+   BRIDGE - PROFESSIONAL SOCIAL FEED
+
+================================= */
+
+.post-composer {
+
+    background: #172541;
+
+    border: 1px solid #344d75;
+
+    border-radius: 16px;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+}
+
+.post-composer h3 {
+
+    color: #ffffff;
+
+    font-size: 22px;
+
+    margin-bottom: 12px;
+
+}
+
+.post-composer p {
+
+    color: #cbd5e1;
+
+    margin-bottom: 15px;
+
+}
+
+#post-input {
+
+    display: block;
+
+    width: 100%;
+
+    min-height: 110px;
+
+    padding: 15px;
+
+    background: #0c1930;
+
+    color: #ffffff;
+
+    border: 1px solid #405b83;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    resize: vertical;
+
+    outline: none;
+
+    box-sizing: border-box;
+
+}
+
+#post-input:focus {
+
+    border-color: #38bdf8;
+
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+
+}
+
+#post-input::placeholder {
+
+    color: #94a3b8;
+
+}
+
+.composer-buttons {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 15px;
+
+}
+
+#publish-post,
+
+#cancel-post {
+
+    padding: 11px 22px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+#publish-post {
+
+    background: #1687e8;
+
+    color: white;
+
+}
+
+#publish-post:hover {
+
+    background: #0870c9;
+
+    transform: translateY(-2px);
+
+}
+
+#cancel-post {
+
+    background: #34445e;
+
+    color: white;
+
+}
+
+#cancel-post:hover {
+
+    background: #475b78;
+
+}
+
+.feed-main .post-card {
+
+    background: #172541;
+
+    border: 1px solid #344d75;
+
+    border-radius: 16px;
+
+    padding: 22px;
+
+    margin-top: 20px;
+
+    color: #ffffff;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+
+}
+
+.feed-main .post-card h3 {
+
+    color: #60bdf8;
+
+    margin-bottom: 12px;
+
+}
+
+.feed-main .post-card p {
+
+    color: #e2e8f0;
+
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+
+}
+
+.feed-main .post-card small {
+
+    display: block;
+
+    color: #94a3b8;
+
+    margin-top: 12px;
+
+}
+
+@media (max-width: 600px) {
+
+    .post-composer {
+
+        padding: 18px;
+
+    }
+
+    .composer-buttons button {
+
+        flex: 1;
+
+    }
+
+}
+
+/* =================================
+
+   BRIDGE - PREMIUM USER PROFILE
+
+================================= */
+
+.profile-section {
+
+    width: 100%;
+
+    margin: 45px auto 35px;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+
+}
+
+.profile-card {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    background: #172541;
+
+    border: 1px solid #344d75;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+}
+
+.profile-cover {
+
+    height: 180px;
+
+    background: linear-gradient(
+
+        135deg,
+
+        #0759a8,
+
+        #1687e8,
+
+        #38bdf8
+
+    );
+
+}
+
+.profile-info {
+
+    padding: 0 30px 30px;
+
+    text-align: center;
+
+}
+
+.profile-avatar {
+
+    width: 115px;
+
+    height: 115px;
+
+    margin: -58px auto 15px;
+
+    border: 5px solid #172541;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #1687e8, #38bdf8);
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 48px;
+
+    font-weight: bold;
+
+    position: relative;
+
+}
+
+.profile-info h2 {
+
+    color: white;
+
+    font-size: 26px;
+
+    margin: 10px 0 5px;
+
+}
+
+.profile-username {
+
+    color: #38bdf8;
+
+    font-size: 15px;
+
+    margin-bottom: 15px;
+
+}
+
+.profile-bio {
+
+    color: #cbd5e1;
+
+    max-width: 550px;
+
+    margin: 15px auto 25px;
+
+    line-height: 1.7;
+
+}
+
+.profile-stats {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 55px;
+
+    flex-wrap: wrap;
+
+    margin: 25px 0;
+
+}
+
+.profile-stats div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+.profile-stats strong {
+
+    color: #38bdf8;
+
+    font-size: 23px;
+
+}
+
+.profile-stats span {
+
+    color: #cbd5e1;
+
+    font-size: 14px;
+
+}
+
+.edit-profile-btn {
+
+    background: #1687e8;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 12px 30px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.edit-profile-btn:hover {
+
+    background: #0870c9;
+
+    transform: translateY(-2px);
+
+}
+
+@media (max-width: 600px) {
+
+    .profile-section {
+
+        padding: 10px;
+
+    }
+
+    .profile-cover {
+
+        height: 130px;
+
+    }
+
+    .profile-info {
+
+        padding: 0 15px 25px;
+
+    }
+
+    .profile-stats {
+
+        gap: 25px;
+
+    }
+
+}
+
+/* BRIDGE Comment Styling */
+
+p:has(> button) {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    padding: 10px 14px;
+
+    border-radius: 10px;
+
+    margin: 8px 0;
+
+    color: #ffffff;
+
+}
+
+p:has(> button) button {
+
+    background: #e74c3c;
+
+    color: white;
+
+    border: none;
+
+    padding: 7px 13px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+}
+
+p:has(> button) button:hover {
+
+    background: #c0392b;
+
+}
+
+input[placeholder="Write a comment..."] {
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    border: 1px solid #6da9ff;
+
+}
+
+input[placeholder="Write a comment..."] + button {
+
+    background: #168de2;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 15px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+.notification-btn {
+
+    background: #172033;
+
+    color: white;
+
+    border: 1px solid #40516f;
+
+    padding: 10px 15px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+}
+
+.notification-btn:hover {
+
+    background: #263c62;
+
+}
+/* BRIDGE PRIVACY & SECURITY CENTRE */
+
+.privacy-section {
+
+    background: linear-gradient(145deg, #102b50, #071629);
+
+    border: 1px solid #2878c7;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    margin: 30px 0;
+
+    color: white;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+}
+
+.privacy-section h2 {
+
+    color: #55c8ff;
+
+    margin-bottom: 10px;
+
+}
+
+.privacy-section > p {
+
+    color: #b8cce3;
+
+    margin-bottom: 20px;
+
+}
+
+.privacy-option {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #294766;
+
+}
+
+.privacy-option h3 {
+
+    margin: 0 0 6px;
+
+    color: white;
+
+}
+
+.privacy-option p {
+
+    margin: 0;
+
+    color: #b8cce3;
+
+}
+
+.privacy-option button {
+
+    background: #087fca;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 10px 18px;
+
+    cursor: pointer;
+
+}
+
+.privacy-option button:hover {
+
+    background: #05a5ff;
+
+}
+
+/* ==============================
+
+   BRIDGE MEMBER CONNECTIONS
+
+============================== */
+
+.connections-section {
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    max-width: 750px;
+
+    background: #111827;
+
+    border: 1px solid #263449;
+
+    border-radius: 16px;
+
+    color: #ffffff;
+
+}
+
+.connections-section h2 {
+
+    color: #60a5fa;
+
+    margin-bottom: 10px;
+
+}
+
+.connections-section > p {
+
+    color: #aab6c8;
+
+    margin-bottom: 22px;
+
+}
+
+.connection-search {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+}
+
+.connection-search input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 13px;
+
+    border: 1px solid #334155;
+
+    border-radius: 9px;
+
+    background: #1e293b;
+
+    color: white;
+
+    outline: none;
+
+}
+
+.connection-search button {
+
+    padding: 12px 18px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #2563eb;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.connection-area {
+
+    margin-top: 25px;
+
+    padding: 18px;
+
+    background: #1e293b;
+
+    border-radius: 12px;
+
+}
+
+.connection-area h3 {
+
+    color: #93c5fd;
+
+    margin-bottom: 12px;
+
+}
+
+#memberSearchResults,
+
+#connectionRequests,
+
+#myConnections {
+
+    color: #cbd5e1;
+
+    margin-top: 12px;
+
+}
+
+@media (max-width: 600px) {
+
+    .connections-section {
+
+        padding: 16px;
+
+        margin: 15px 10px;
+
+    }
+
+    .connection-search {
+
+        flex-direction: column;
+
+    }
+
+    .connection-search button {
+
+        width: 100%;
+
+    }
+
+}
+
+/* END BRIDGE CONNECTIONS DESIGN */
